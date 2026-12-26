@@ -1,0 +1,4 @@
+technology,diesel_litres_per_trip,shore_electricity_kwh_per_trip,co2_kg_per_trip,operating_cost_gbp_per_trip,annual_co2_tonnes,required_battery_kwh,simple_payback
+Diesel,569.1,0.0,1525.3,806.06,381.3,,No payback on operating savings
+Hybrid,429.1,646.5,1283.9,798.65,321.0,855,404.8 years
+Battery-electric,0.0,2585.9,535.3,756.48,133.8,3420,201.7 years
