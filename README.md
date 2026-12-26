@@ -8,6 +8,14 @@ The project combines marine engineering, renewable-energy systems, energy modell
 
 *Illustrative photorealistic render of an unbranded hybrid CTV operating in a UK offshore wind farm. The live dashboard also includes a rotatable 3D operations model.*
 
+
+
+
+**▶ Watch the narrated HD project presentation — professional audio explains the engineering work, methods and headline results.**
+
+https://github.com/user-attachments/assets/bfdf7143-5355-485e-a4d8-ffd28ccfa083
+
+
 ## Skills demonstrated
 
 - Marine and offshore-wind operations knowledge
