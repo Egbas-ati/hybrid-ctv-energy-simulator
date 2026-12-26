@@ -136,10 +136,10 @@ This is a first-pass screening model. It does not yet include:
 - Hull resistance curves or computational fluid dynamics
 - Detailed engine and genset fuel-consumption maps
 - Weather routing, tides, currents, or dynamic positioning loads
-- Battery degradation, thermal limits, weight, or volume constraints
+- Detailed battery thermal limits, weight distribution, or volume constraints
 - Charging availability and turnaround-time constraints
 - Classification-society, safety, and redundancy requirements
-- Discounted cash-flow analysis or residual vessel value
+- Full tax, financing-structure and residual-value appraisal
 
 Next-stage improvements include vessel-specific calibration against fuel logs, charging-window optimisation, operational optimisation, and comparison with alternative fuels such as HVO and methanol.
 
